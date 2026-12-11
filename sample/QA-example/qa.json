@@ -1,0 +1,7 @@
+{
+  "source": "messy.csv",
+  "input_records": 6,
+  "accepted": 2,
+  "quarantined": 4,
+  "ready_for_reporting": false
+}

@@ -1,0 +1,5 @@
+source_record,reason
+3,duplicate date/platform/campaign_id
+4,duplicate date/platform/campaign_id
+5,currency must be PKR
+6,platform_leads must be a nonnegative whole number

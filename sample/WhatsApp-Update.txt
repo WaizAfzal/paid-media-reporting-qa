@@ -1,0 +1,8 @@
+Synthetic portfolio example · Paid media update
+1–28 November 2026 compared with 1–28 October 2026.
+
+Spend rose from PKR 30,000 to PKR 32,400 (8%).
+Google Ads reported 90 leads (previously 60). Cost per lead moved from PKR 300 to PKR 240, down 20%.
+Meta Ads reported 45 leads (previously 60). Cost per lead moved from PKR 200 to PKR 240, up 20%.
+
+Before changing budgets, could we check how many leads from each source qualified? The figures above use each platform’s own attribution.
